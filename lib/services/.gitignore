@@ -1,0 +1,28 @@
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Temporary and backup files
+build_log.txt
+*.zip
+WardrobeWise_Backup/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Private credentials
+*service-account*.json

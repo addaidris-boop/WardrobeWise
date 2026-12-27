@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107276814764",
+    "project_id": "wardrobewise-5d2c8",
+    "storage_bucket": "wardrobewise-5d2c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107276814764:android:8a0ceb65405fb0b7d05209",
+        "android_client_info": {
+          "package_name": "com.example.wear_wise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYEORZw67XiJI9cbduM8EDGlGHFY-cz1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
